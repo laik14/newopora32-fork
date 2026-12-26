@@ -35,6 +35,16 @@ document.addEventListener('DOMContentLoaded', () => {
     // Apply theme class for future CSS overrides
     document.body.classList.add('opora-theme');
 
+    // Sticky navbar: translucent background while scrolling
+    const siteHeader = document.querySelector('header');
+    if (siteHeader) {
+        const updateHeaderState = () => {
+            siteHeader.classList.toggle('is-scrolled', window.scrollY > 4);
+        };
+        window.addEventListener('scroll', updateHeaderState, { passive: true });
+        updateHeaderState();
+    }
+
     // Side navigation dots (placeholder wiring)
     const dots = document.querySelectorAll('.opora-nav-dots button[data-target]');
     dots.forEach((dot) => {

@@ -5,6 +5,16 @@
     var root = document.getElementById('blogApp');
     if (!root) return;
 
+    // Sticky navbar: translucent background while scrolling
+    var siteHeader = document.querySelector('header');
+    if (siteHeader) {
+        var updateHeaderState = function () {
+            siteHeader.classList.toggle('is-scrolled', window.scrollY > 4);
+        };
+        window.addEventListener('scroll', updateHeaderState, { passive: true });
+        updateHeaderState();
+    }
+
     var allPosts = Array.isArray(window.OPORA_BLOG_POSTS) ? window.OPORA_BLOG_POSTS : [];
     var posts = allPosts
         .filter(function (post) { return post && post.published !== false; })

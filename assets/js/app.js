@@ -493,7 +493,7 @@
                         </div>
                         <p style="font-size: 18px; margin-bottom: 30px; color: #333;">Круглосуточная линия помощи в ${city.name}</p>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 20px; margin: 20px 0;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 20px; margin: 20px 0;">
                             <h4 style="margin-bottom: 10px;">🚨 Экстренные случаи в ${city.name}:</h4>
                             <p>• Кризисные состояния в отношениях</p>
                             <p>• Алкогольное отравление</p>
@@ -519,7 +519,7 @@
                         <div style="font-size: 22px; font-weight: bold; margin-bottom: 10px;">г. ${city.geoPlace}</div>
                         <div style="font-size: 20px; margin-bottom: 20px;">${city.address}</div>
                         
-                        <div style="border: 2px solid #000; margin: 20px 0; height: 400px; position: relative; overflow: hidden; background: #f5f5f5;" id="mapContainer">
+                        <div style="border: 1px solid #000; margin: 20px 0; height: 400px; position: relative; overflow: hidden; background: #f5f5f5;" id="mapContainer">
                             <div id="mapPlaceholder" style="
                                 position: absolute;
                                 top: 0;
@@ -554,7 +554,7 @@
                                 left: 20px;
                                 right: 20px;
                                 background: rgba(244, 208, 63, 0.95);
-                                border: 2px solid #000;
+                                border: 1px solid #000;
                                 padding: 8px 15px;
                                 font-size: 12px;
                                 color: #000;
@@ -569,7 +569,7 @@
                             </div>
                         </div>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 15px; margin: 20px 0;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 15px; margin: 20px 0;">
                             <h4>🚗 Как добраться в ${city.name}:</h4>
                             <p>• Общественный транспорт</p>
                             <p>• Парковка: бесплатная для пациентов</p>
@@ -971,7 +971,7 @@
                     <div style="padding: 20px; line-height: 1.6;">
                         <h3>Политика конфиденциальности проекта ОПОРА</h3>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 20px; margin: 20px 0; ">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 20px; margin: 20px 0; ">
                             <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">📞 Анонимность гарантирована!</h4>
                             <p style="margin-bottom: 10px; font-weight: 500;">Консультации и терапии проводятся конфиденциально; персональные данные не разглашаются.</p>
                             <div style="display: grid; grid-template-columns: 1fr; gap: 8px; font-size: 14px;">
@@ -1015,7 +1015,7 @@
                     <div style="padding: 20px;">
                         <h3>Лицензии и сертификаты центра "Возрождение"</h3>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 20px; margin: 20px 0; ">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 20px; margin: 20px 0; ">
                             <h4 style="margin-bottom: 15px; font-size: 20px;">🏥 Лицензия на медицинскую деятельность</h4>
                             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 16px;">
                                 <div><strong>Номер лицензии:</strong><br>ЛО-32-01-002847</div>
@@ -1029,8 +1029,8 @@
                         </div>
                         
                         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 20px 0;">
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">👨‍⚕️ Главный врач</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">👨‍⚕️ Главный врач</h4>
                                 <p><strong>Иванов Сергей Петрович</strong></p>
                                 <p>• Клинический психолог / специалист по созависимости<br>
                                 • Стаж работы: 22 года<br>
@@ -1040,8 +1040,8 @@
                                 • Прием: Брянск, Калуга</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🧠 Главный психотерапевт</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🧠 Главный психотерапевт</h4>
                                 <p><strong>Петрова Елена Ивановна</strong></p>
                                 <p>• Врач-психотерапевт высшей категории<br>
                                 • Стаж работы: 18 лет<br>
@@ -1051,8 +1051,8 @@
                                 • Прием: Брянск, Тула</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🔬 Заведующий лабораторией</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🔬 Заведующий лабораторией</h4>
                                 <p><strong>Сидоров Андрей Михайлович</strong></p>
                                 <p>• Врач лабораторной диагностики<br>
                                 • Стаж работы: 15 лет<br>
@@ -1062,8 +1062,8 @@
                                 • Анализы во всех филиалах</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">👩‍⚕️ Клинический психолог (Тула)</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">👩‍⚕️ Клинический психолог (Тула)</h4>
                                 <p><strong>Козлова Анна Владимировна</strong></p>
                                 <p>• Клинический психолог, специалист по созависимости<br>
                                 • Стаж работы: 16 лет<br>
@@ -1073,8 +1073,8 @@
                                 • Прием: Тула, Новомосковск</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🧑‍⚕️ Врач-психиатр (Орёл)</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🧑‍⚕️ Врач-психиатр (Орёл)</h4>
                                 <p><strong>Морозов Игорь Николаевич</strong></p>
                                 <p>• Врач-психиатр высшей категории<br>
                                 • Стаж работы: 20 лет<br>
@@ -1084,8 +1084,8 @@
                                 • Прием: Орёл, Курск</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">👨‍⚕️ Клинический психолог (Екатеринбург)</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">👨‍⚕️ Клинический психолог (Екатеринбург)</h4>
                                 <p><strong>Волков Дмитрий Александрович</strong></p>
                                 <p>• Клинический психолог<br>
                                 • Стаж работы: 12 лет<br>
@@ -1095,8 +1095,8 @@
                                 • Прием: Екатеринбург</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">👩‍⚕️ Врач-психотерапевт (Чебоксары)</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">👩‍⚕️ Врач-психотерапевт (Чебоксары)</h4>
                                 <p><strong>Федорова Ольга Сергеевна</strong></p>
                                 <p>• Врач-психотерапевт первой категории<br>
                                 • Стаж работы: 14 лет<br>
@@ -1106,8 +1106,8 @@
                                 • Прием: Чебоксары</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🔬 Врач-токсиколог</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🔬 Врач-токсиколог</h4>
                                 <p><strong>Николаев Павел Иванович</strong></p>
                                 <p>• Врач-токсиколог высшей категории<br>
                                 • Стаж работы: 19 лет<br>
@@ -1117,8 +1117,8 @@
                                 • Консультации во всех городах</p>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🧠 Нейропсихолог</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🧠 Нейропсихолог</h4>
                                 <p><strong>Смирнова Татьяна Петровна</strong></p>
                                 <p>• Клинический психолог<br>
                                 • Стаж работы: 11 лет<br>
@@ -1129,8 +1129,8 @@
                             </div>
                         </div>
                         
-                        <div style="background: #fff; border: 2px solid #000; margin: 20px 0; ">
-                            <h4 style="background: #f4d03f; padding: 15px; margin: 0; border-bottom: 2px solid #000;">🏢 Разрешения и аккредитация</h4>
+                        <div style="background: #fff; border: 1px solid #000; margin: 20px 0; ">
+                            <h4 style="background: #f4d03f; padding: 15px; margin: 0; border-bottom: 1px solid #000;">🏢 Разрешения и аккредитация</h4>
                             <div style="padding: 15px;">
                                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
                                     <div>
@@ -1157,7 +1157,7 @@
                             </div>
                         </div>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 15px; text-align: center; margin: 20px 0;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 15px; text-align: center; margin: 20px 0;">
                             <h4>✅ Профессиональный подход</h4>
                             <p style="margin: 5px 0;">Все специалисты имеют профильное психологическое образование</p>
                             <p style="margin: 5px 0; font-size: 14px;">Регулярное повышение квалификации и участие в профессиональных конференциях</p>
@@ -1172,11 +1172,11 @@
                         <h3>Отзывы участников проекта ОПОРА</h3>
                         
                         <div class="reviews-carousel-container" style="position: relative; margin: 20px 0;">
-                            <div class="reviews-carousel" style="position: relative; overflow: hidden; border: 2px solid #000; background: #fff;">
+                            <div class="reviews-carousel" style="position: relative; overflow: hidden; border: 1px solid #000; background: #fff;">
                                 <div class="reviews-track" style="display: flex; transition: transform 0.5s ease;" id="reviewsTrack">
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Е</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Е</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Елена, Брянск</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Личные консультации</div>
@@ -1193,7 +1193,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">С</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">С</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Светлана и Андрей, Тула</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Семейное консультирование</div>
@@ -1210,7 +1210,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">И</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">И</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Игорь, 28 лет</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Поддержка и восстановление семьи</div>
@@ -1227,7 +1227,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Т</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Т</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Татьяна, 42 года (Тула)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Психологическая коррекция (метод Довженко)</div>
@@ -1244,7 +1244,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">В</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">В</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Виктор, 31 год (Орёл)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Лечение сложных зависимостей и поддержка</div>
@@ -1261,7 +1261,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Д</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Д</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Дмитрий, 45 лет (Екатеринбург)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Поддержка при тяжёлых зависимостях</div>
@@ -1278,7 +1278,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Н</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Н</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Наталья, 39 лет (Чебоксары)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Амбулаторное лечение</div>
@@ -1295,7 +1295,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">С</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">С</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Сергей, 26 лет (Калуга)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Лечение солевой зависимости</div>
@@ -1312,7 +1312,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px 80px 60px 80px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Л</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Л</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Людмила, 48 лет (Новомосковск)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Лечение игровой зависимости</div>
@@ -1329,7 +1329,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px 80px 60px 80px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Е</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Е</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Елена, 33 года (Брянск)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Поддержка женщин при зависимости</div>
@@ -1346,7 +1346,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px 80px 60px 80px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Р</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">Р</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Роман, 41 год (Калуга)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Поддержка при комплексных зависимостях</div>
@@ -1363,7 +1363,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px 80px 60px 80px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">А</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">А</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Андрей, 29 лет (Чебоксары)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Лечение спайсовой зависимости</div>
@@ -1380,7 +1380,7 @@
                                     
                                     <div class="review-card" style="min-width: 100%; padding: 30px 80px 60px 80px; box-sizing: border-box;">
                                         <div class="review-header" style="display: flex; align-items: center; margin-bottom: 20px;">
-                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">О</div>
+                                            <div class="review-avatar" style="width: 60px; height: 60px; border-radius: 50%; background: #f4d03f; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin-right: 15px;">О</div>
                                             <div class="review-info">
                                                 <h4 style="margin: 0 0 5px 0; font-size: 18px; color: #000;">Ольга (мама пациента)</h4>
                                                 <div class="review-meta" style="font-size: 14px; color: #666; margin-bottom: 5px;">Поддержка семьи при зависимости</div>
@@ -1417,7 +1417,7 @@
                             </div>
                         </div>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 15px; margin: 20px 0; text-align: center;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 15px; margin: 20px 0; text-align: center;">
                             <h4>Оценка участников проекта</h4>
                             <div style="font-size: 24px; margin: 10px 0;">⭐⭐⭐⭐⭐</div>
                             <p><strong>4.9 из 5</strong> на основе 347 отзывов</p>
@@ -1433,12 +1433,12 @@
                         <h3>Часто задаваемые вопросы</h3>
                         
                         <div class="faq-accordion" style="margin-top: 20px;">
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>❓ Как обеспечивается конфиденциальность в проекте ОПОРА?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Мы гарантируем 100% конфиденциальность вашего обращения.</strong></p>
                                     <p><strong>Что это означает:</strong></p>
                                     <ul style="margin: 10px 0; padding-left: 20px;">
@@ -1453,12 +1453,12 @@
                                 </div>
                             </div>
                             
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>💰 Сколько стоит консультация?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Стоимость услуг проекта ОПОРА (цены актуальны на 2025 год):</strong></p>
                                     
                                     <div style="margin: 15px 0;">
@@ -1493,12 +1493,12 @@
                                 </div>
                             </div>
                             
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>⏰ Работаете ли вы круглосуточно?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Да, мы работаем 24/7 без выходных и праздников.</strong></p>
                                     
                                     <div style="margin: 15px 0;">
@@ -1534,12 +1534,12 @@
                                 </div>
                             </div>
                             
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>📋 Нужно ли согласие пациента на лечение?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Да, согласие пациента обязательно для всех видов лечения.</strong></p>
                                     
                                     <div style="margin: 15px 0;">
@@ -1576,12 +1576,12 @@
                                 </div>
                             </div>
                             
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>💝 Какие гарантии дает проект ОПОРА?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Мы гарантируем профессиональный подход и поддержку на всех этапах работы.</strong></p>
                                     
                                     <div style="margin: 15px 0;">
@@ -1621,12 +1621,12 @@
                                 </div>
                             </div>
                             
-                            <div class="faq-item" style="border: 2px solid #000; margin-bottom: 10px; background: #fff; ">
-                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 2px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
+                            <div class="faq-item" style="border: 1px solid #000; margin-bottom: 10px; background: #fff; ">
+                                <div class="faq-header" onclick="toggleFaqItem(this)" style="background: #f4d03f; padding: 15px; cursor: pointer; border-bottom: 1px solid #000; display: flex; justify-content: space-between; align-items: center; font-weight: bold; transition: all 0.15s ease;">
                                     <span>🚗 В каких городах работает проект ОПОРА?</span>
                                     <span class="faq-toggle" style="font-size: 18px; transition: transform 0.3s ease;">+</span>
                                 </div>
-                                <div class="faq-content" style="padding: 15px; display: none; border-top: 2px solid #000;">
+                                <div class="faq-content" style="padding: 15px; display: none; border-top: 1px solid #000;">
                                     <p><strong>Да, мы работаем в нескольких регионах центральной России и предоставляем выездные консультации.</strong></p>
                                     
                                     <div style="margin: 15px 0;">
@@ -1683,20 +1683,20 @@
                     <div style="padding: 20px;">
                         <h3 id="sitemapTitle">Карта сайта - Проект ОПОРА</h3>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 15px; margin: 20px 0; text-align: center;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 15px; margin: 20px 0; text-align: center;">
                             <h4>🌍 Выберите ваш город для просмотра информации</h4>
                             <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 15px 0;">
-                                <button onclick="updateSitemapForCity('bryansk')" style="background: #fff; border: 2px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-bryansk">Брянск</button>
-                                <button onclick="updateSitemapForCity('tula')" style="background: #fff; border: 2px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-tula">Тула</button>
-                                <button onclick="updateSitemapForCity('novomoskovsk')" style="background: #fff; border: 2px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-novomoskovsk">Новомосковск</button>
-                                <button onclick="updateSitemapForCity('kaluga')" style="background: #fff; border: 2px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-kaluga">Калуга</button>
-                                <button onclick="updateSitemapForCity('orel')" style="background: #fff; border: 2px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-orel">Орёл</button>
+                                <button onclick="updateSitemapForCity('bryansk')" style="background: #fff; border: 1px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-bryansk">Брянск</button>
+                                <button onclick="updateSitemapForCity('tula')" style="background: #fff; border: 1px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-tula">Тула</button>
+                                <button onclick="updateSitemapForCity('novomoskovsk')" style="background: #fff; border: 1px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-novomoskovsk">Новомосковск</button>
+                                <button onclick="updateSitemapForCity('kaluga')" style="background: #fff; border: 1px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-kaluga">Калуга</button>
+                                <button onclick="updateSitemapForCity('orel')" style="background: #fff; border: 1px solid #000; padding: 8px 15px; cursor: pointer;  font-weight: bold;" id="sitemap-orel">Орёл</button>
                             </div>
                         </div>
                         
                         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🏠 Основные разделы</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🏠 Основные разделы</h4>
                                 <div style="line-height: 2;">
                                     <p><a href="#home" onclick="closeFooterModal(); return true;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🏡 Главная страница</a></p>
                                     <p><a href="#services" onclick="closeFooterModal(); return true;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">💊 Услуги проекта</a></p>
@@ -1705,8 +1705,8 @@
                                 </div>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;" id="sitemapServicesTitle">💊 Услуги в Брянске</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;" id="sitemapServicesTitle">💊 Услуги в Брянске</h4>
                                 <div style="line-height: 2;">
                                     <p><a href="#services" onclick="closeFooterModal(); openModal('emergency'); return false;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🧪 Экстренная поддержка</a></p>
                                     <p><a href="#services" onclick="closeFooterModal(); openModal('course'); return false;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🧠 Интенсивный курс</a></p>
@@ -1717,8 +1717,8 @@
                                 </div>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">🔗 Полезная информация</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">🔗 Полезная информация</h4>
                                 <div style="line-height: 2;">
                                     <p><a href="#" onclick="openFooterModal('privacy'); return false;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🔒 Политика конфиденциальности</a></p>
                                     <p><a href="#" onclick="openFooterModal('licenses'); return false;" style="color: #333; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">📜 Лицензии и сертификаты</a></p>
@@ -1728,8 +1728,8 @@
                                 </div>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;" id="sitemapContactTitle">📞 Контакты в Брянске</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;" id="sitemapContactTitle">📞 Контакты в Брянске</h4>
                                 <div style="line-height: 2;" id="sitemapContactInfo">
                                     <p><a href="tel:+7-919-207-14-24" style="color: #27ae60; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">📞 +7 (919) 207-14-24</a></p>
                                     <p><a href="mailto:ya@laik14.ru" style="color: #3498db; text-decoration: none; font-weight: 500; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">📧 ya@laik14.ru</a></p>
@@ -1738,8 +1738,8 @@
                                 </div>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;" id="sitemapSpecialtyTitle">🏥 Специализация в Брянске</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;" id="sitemapSpecialtyTitle">🏥 Специализация в Брянске</h4>
                                 <div style="line-height: 2;" id="sitemapSpecialtyInfo">
                                     <p style="color: #333; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🍷 Работа с зависимостями и созависимостью</p>
                                     <p style="color: #333; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">💊 Работа с зависимостью и созависимостью</p>
@@ -1750,8 +1750,8 @@
                                 </div>
                             </div>
                             
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff; ">
-                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 2px solid #000;">📊 Статистика и цены</h4>
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff; ">
+                                <h4 style="background: #f4d03f; margin: -15px -15px 15px -15px; padding: 15px; border-bottom: 1px solid #000;">📊 Статистика и цены</h4>
                                 <div style="line-height: 2;" id="sitemapPriceInfo">
                                     <p style="color: #333; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">💰 Экстренная поддержка: от 8 000₽/Консультация</p>
                                     <p style="color: #333; display: block; padding: 5px 0; border-bottom: 1px solid #eee;">🏥 Реабилитация: от 45 000₽/Курс</p>
@@ -1763,17 +1763,17 @@
                             </div>
                         </div>
                         
-                        <div style="background: #27ae60; color: #fff; border: 2px solid #000; padding: 20px; margin: 20px 0; text-align: center; ">
+                        <div style="background: #27ae60; color: #fff; border: 1px solid #000; padding: 20px; margin: 20px 0; text-align: center; ">
                             <h4 style="margin-bottom: 15px;">🌟 Быстрые действия</h4>
                             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
-                                <button onclick="closeFooterModal(); openContactModal('phone');" style="background: #fff; color: #333; border: 2px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📞 ПОЗВОНИТЬ СЕЙЧАС</button>
-                                <button onclick="closeFooterModal(); openContactModal('email');" style="background: #fff; color: #333; border: 2px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📧 НАПИСАТЬ</button>
-                                <button onclick="closeFooterModal(); openContactModal('address');" style="background: #fff; color: #333; border: 2px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📍 ПОКАЗАТЬ АДРЕС</button>
-                                <button onclick="closeFooterModal(); openModal('emergency');" style="background: #fff; color: #333; border: 2px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">� ПОЛУЧИТЬ ПОДДЕРЖКУ</button>
+                                <button onclick="closeFooterModal(); openContactModal('phone');" style="background: #fff; color: #333; border: 1px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📞 ПОЗВОНИТЬ СЕЙЧАС</button>
+                                <button onclick="closeFooterModal(); openContactModal('email');" style="background: #fff; color: #333; border: 1px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📧 НАПИСАТЬ</button>
+                                <button onclick="closeFooterModal(); openContactModal('address');" style="background: #fff; color: #333; border: 1px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">📍 ПОКАЗАТЬ АДРЕС</button>
+                                <button onclick="closeFooterModal(); openModal('emergency');" style="background: #fff; color: #333; border: 1px solid #000; padding: 12px 20px; cursor: pointer; font-weight: bold; ">� ПОЛУЧИТЬ ПОДДЕРЖКУ</button>
                             </div>
                         </div>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 20px; margin: 20px 0; text-align: center; ">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 20px; margin: 20px 0; text-align: center; ">
                             <h4 id="sitemapGeographyTitle">🌍 География проекта ОПОРА</h4>
                             <p style="margin: 10px 0;">Психологическая поддержка и сопровождение для семей в центральной России</p>
                             <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 15px 0;">
@@ -1805,35 +1805,35 @@
                     <div style="padding: 20px;">
                         <div style="text-align: center; font-size: 36px; margin-bottom: 20px;">🕐</div>
                         
-                        <div style="background: #f4d03f; border: 2px solid #000; padding: 20px; margin-bottom: 20px; text-align: center;">
+                        <div style="background: #f4d03f; border: 1px solid #000; padding: 20px; margin-bottom: 20px; text-align: center;">
                             <h3 style="margin-bottom: 15px; font-size: 24px;">⏰ КРУГЛОСУТОЧНО БЕЗ ВЫХОДНЫХ</h3>
                             <p style="font-size: 18px; margin: 0;">Экстренная помощь 24/7</p>
                         </div>
                         
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px;">
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff;">
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff;">
                                 <h4>🏥 Стационар</h4>
                                 <p>Пн-Вс: 00:00-24:00</p>
                                 <p>Прием без записи</p>
                             </div>
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff;">
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff;">
                                 <h4>👨‍⚕️ Консультации</h4>
                                 <p>Пн-Пт: 09:00-21:00</p>
                                 <p>Сб-Вс: 10:00-18:00</p>
                             </div>
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff;">
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff;">
                                 <h4>🚑 Выезд на дом</h4>
                                 <p>Круглосуточно</p>
                                 <p>Время прибытия: 30-60 мин</p>
                             </div>
-                            <div style="border: 2px solid #000; padding: 15px; background: #fff;">
+                            <div style="border: 1px solid #000; padding: 15px; background: #fff;">
                                 <h4>📞 Горячая линия</h4>
                                 <p>24/7 без перерывов</p>
                                 <p>Анонимные консультации</p>
                             </div>
                         </div>
                         
-                        <div style="background: #ff6b6b; color: #fff; border: 2px solid #000; padding: 15px; text-align: center;">
+                        <div style="background: #ff6b6b; color: #fff; border: 1px solid #000; padding: 15px; text-align: center;">
                             <h4 style="margin-bottom: 10px;">🚨 ЭКСТРЕННАЯ ПОМОЩЬ</h4>
                             <p style="margin: 0;">При угрозе жизни - немедленно звоните!</p>
                             <p style="font-size: 20px; font-weight: bold; margin: 10px 0;">+7 (919) 207-14-24</p>
