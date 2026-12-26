@@ -1,0 +1,300 @@
+/* Админка блога ОПОРА — плоский стиль, палитра сайта */
+* {
+    box-sizing: border-box;
+}
+
+body.admin-body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #000;
+    line-height: 1.5;
+}
+
+.admin-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.admin-top {
+    background: #fff;
+    border-bottom: 2px solid #000;
+}
+
+.admin-top-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    flex-wrap: wrap;
+}
+
+.admin-logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+
+.admin-nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-nav a {
+    color: #000;
+    text-decoration: none;
+    border: 2px solid #000;
+    padding: 8px 14px;
+    font-weight: bold;
+    background: #fff;
+}
+
+.admin-nav a:hover {
+    background: #f4d03f;
+}
+
+.admin-main {
+    padding: 30px 0 60px;
+}
+
+.admin-main h1 {
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.admin-main h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.card {
+    background: #fff;
+    border: 2px solid #000;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.hint {
+    color: #555;
+    font-size: 14px;
+    margin: 6px 0 12px;
+}
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+textarea {
+    width: 100%;
+    font: inherit;
+    color: #000;
+    background: #fff;
+    border: 2px solid #000;
+    padding: 9px 10px;
+    margin-top: 5px;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+    outline: 2px solid #f4d03f;
+    outline-offset: 1px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+#postContent {
+    min-height: 320px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+}
+
+button {
+    font: inherit;
+    font-weight: bold;
+    color: #000;
+    background: #fff;
+    border: 2px solid #000;
+    padding: 9px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f4d03f;
+}
+
+button.primary {
+    background: #f4d03f;
+}
+
+button.primary:hover {
+    background: #f1c40f;
+}
+
+button.danger {
+    border-color: #b00020;
+    color: #b00020;
+}
+
+button.danger:hover {
+    background: #ffe5e9;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.status {
+    min-height: 24px;
+    padding: 10px 14px;
+    border: 2px solid #000;
+    background: #fff;
+    margin-bottom: 20px;
+}
+
+.status:empty {
+    display: none;
+}
+
+.status-ok {
+    background: #e6f4ea;
+}
+
+.status-error {
+    background: #ffe5e9;
+}
+
+.status-info {
+    background: #fffbe6;
+}
+
+.admin-layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.post-item {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+}
+
+.post-item.active {
+    background: #f4d03f;
+}
+
+.post-item-title {
+    display: block;
+    font-size: 15px;
+}
+
+.post-item-meta {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+.editor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.editor-grid .full {
+    grid-column: 1 / -1;
+}
+
+.checkbox-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.checkbox-line input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.preview-box {
+    border: 2px solid #000;
+    padding: 18px;
+    background: #f5f5f5;
+    min-height: 120px;
+}
+
+.preview-box h1,
+.preview-box h2,
+.preview-box h3,
+.preview-box h4 {
+    margin: 15px 0 8px;
+}
+
+.preview-box p {
+    margin: 0 0 10px;
+}
+
+.preview-box blockquote {
+    border-left: 4px solid #f4d03f;
+    margin: 10px 0;
+    padding: 8px 14px;
+    background: #fff;
+}
+
+.editor-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+    .admin-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .editor-grid {
+        grid-template-columns: 1fr;
+    }
+}

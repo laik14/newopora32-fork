@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Админка блога — ОПОРА</title>
+    <link rel="stylesheet" href="assets/styles/admin.css">
+</head>
+<body class="admin-body">
+    <header class="admin-top">
+        <div class="admin-container admin-top-inner">
+            <a href="index.html" class="admin-logo">ОПОРА · Админка блога</a>
+            <nav class="admin-nav">
+                <a href="blog.html">Открыть блог</a>
+                <a href="index.html">На сайт</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-container admin-main">
+        <h1>Публикация в блог</h1>
+        <p class="hint">Пишите в обычном тексте или в Markdown: <strong>**жирный**</strong>, <em>*курсив*</em>, <code>## Заголовок</code>, <code>- список</code>, <code>[ссылка](https://…)</code>.</p>
+
+        <section class="card">
+            <h2>GitHub-репозиторий</h2>
+            <p class="hint">Для публикации нужен fine-grained token GitHub с правом <strong>Contents: Read and write</strong> только для нужного репозитория. Токен хранится в этой вкладке браузера (sessionStorage) и не попадает в код сайта.</p>
+            <div class="settings-grid">
+                <label>Репозиторий (owner/name)
+                    <input type="text" id="repo" value="laik14/newopora32-fork" autocomplete="off">
+                </label>
+                <label>Ветка
+                    <input type="text" id="branch" value="main" autocomplete="off">
+                </label>
+                <label>Путь к файлу записей
+                    <input type="text" id="path" value="blog/posts.js" autocomplete="off">
+                </label>
+                <label>GitHub token
+                    <input type="password" id="token" placeholder="github_pat_…" autocomplete="off">
+                </label>
+            </div>
+            <div class="actions">
+                <button type="button" id="loadLocal">Загрузить локальные посты</button>
+                <button type="button" id="loadGithub">Загрузить из GitHub</button>
+                <button type="button" class="primary" id="publish">Опубликовать в GitHub</button>
+                <button type="button" id="download">Скачать posts.js</button>
+            </div>
+        </section>
+
+        <p id="status" class="status" role="status"></p>
+
+        <div class="admin-layout">
+            <aside class="card">
+                <div class="panel-head">
+                    <h2>Записи</h2>
+                    <button type="button" id="newPost">+ Новый пост</button>
+                </div>
+                <div id="postList"></div>
+            </aside>
+
+            <section class="card">
+                <div id="editorEmpty" class="hint">Выберите запись слева или создайте новый пост.</div>
+
+                <div id="editor" style="display:none;">
+                    <div class="editor-grid">
+                        <label>Заголовок
+                            <input type="text" id="postTitle" autocomplete="off">
+                        </label>
+                        <label>URL-имя (slug)
+                            <input type="text" id="postSlug" placeholder="naprimer-o-sozavisimosti" autocomplete="off">
+                        </label>
+                        <label>Дата
+                            <input type="date" id="postDate">
+                        </label>
+                        <label>Автор (необязательно)
+                            <input type="text" id="postAuthor" autocomplete="off">
+                        </label>
+                        <label class="full">Краткое описание
+                            <textarea id="postExcerpt" rows="2"></textarea>
+                        </label>
+                        <label class="full">Текст статьи (Markdown)
+                            <textarea id="postContent" spellcheck="true"></textarea>
+                        </label>
+                        <div class="full">
+                            <label class="checkbox-line">
+                                <input type="checkbox" id="postPublished" checked>
+                                Опубликовано (показывать в блоге)
+                            </label>
+                        </div>
+                        <div class="full">
+                            <strong>Предпросмотр</strong>
+                            <div id="preview" class="preview-box"></div>
+                        </div>
+                    </div>
+                    <div class="editor-actions">
+                        <span class="hint">Файл: <span id="fileName">blog/posts.js</span></span>
+                        <button type="button" class="danger" id="deletePost">Удалить пост</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="blog/posts.js"></script>
+    <script src="assets/js/markdown.js"></script>
+    <script src="assets/js/admin.js"></script>
+</body>
+</html>
