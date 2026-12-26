@@ -301,3 +301,7 @@ button.danger:hover {
 
 /* ROUNDING_ADMIN */
 button, input, textarea, .card, .post-item, .status, .preview-box { border-radius: 6px; }
+
+/* ADMIN_STRETCH */
+.admin-layout { align-items: stretch; }
+.admin-layout > .card { height: 100%; }

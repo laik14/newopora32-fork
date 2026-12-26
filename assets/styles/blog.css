@@ -215,3 +215,7 @@
 
 /* ROUNDING_BLOG */
 .blog-card, .blog-article, .blog-empty, .blog-content blockquote, .blog-content pre, .blog-content code { border-radius: 6px; }
+
+/* ==== Equal-height blog cards ==== */
+.blog-list { align-items: stretch; grid-auto-rows: 1fr; }
+.blog-card { height: 100%; }
