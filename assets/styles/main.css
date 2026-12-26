@@ -1405,8 +1405,14 @@ nav {
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
             margin-bottom: 30px;
+            align-items: stretch;
         }
-        
+
+        .seo-block {
+            display: flex;
+            flex-direction: column;
+        }
+
         .seo-block h4 {
             font-size: 16px;
             font-weight: bold;
@@ -1419,6 +1425,7 @@ nav {
             position: relative;
             transition: all 0.15s ease;
             display: flex;
+            flex: 1;
             justify-content: space-between;
             align-items: center;
         }
