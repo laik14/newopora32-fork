@@ -2472,3 +2472,14 @@ select,
 [style*="border"] {
     border-radius: 6px;
 }
+/* ==== Equal-height cards inside inline grids in modals ==== */
+[style*="grid-template-columns: repeat(auto-fit"],
+[style*="grid-template-columns:repeat(auto-fit"] {
+    align-items: stretch;
+    grid-auto-rows: 1fr;
+}
+
+[style*="grid-template-columns: repeat(auto-fit"] > div,
+[style*="grid-template-columns:repeat(auto-fit"] > div {
+    height: 100%;
+}
