@@ -13,7 +13,7 @@
                 namePrepositional: 'Брянске', // предложный падеж (в чём?)
                 region: 'Брянская область',
                 phone: '+7 (919) 207-14-24',
-                address: 'ул. Молодежная, д. 1',
+                address: 'ул. Центральная, д. 1в',
                 coords: { lat: '53.304533', lng: '34.311386' },
                 price: { consultation: '3 500', group: '2 000', course: '4 500', support: '25 000' },
                 geoRegion: 'RU-BR',
@@ -1033,7 +1033,7 @@
                             <p style="margin-bottom: 5px; font-size: 14px;">По вопросам обработки персональных данных обращайтесь:</p>
                             <p style="margin: 3px 0; font-size: 14px;"><strong>Email:</strong> ya@laik14.ru</p>
                             <p style="margin: 3px 0; font-size: 14px;"><strong>Телефон:</strong> +7 (919) 207-14-24</p>
-                            <p style="margin: 3px 0; font-size: 14px;"><strong>Адрес:</strong> г. Брянск, ул. Молодежная, д. 1</p>
+                            <p style="margin: 3px 0; font-size: 14px;"><strong>Адрес:</strong> г. Брянск, ул. Центральная, д. 1в</p>
                         </div>
                         
                         <h4>1. Общие положения</h4>

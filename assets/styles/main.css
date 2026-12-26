@@ -2483,3 +2483,23 @@ select,
 [style*="grid-template-columns:repeat(auto-fit"] > div {
     height: 100%;
 }
+/* ==== SEO blocks: equal closed headers, no stretch when one is open ==== */
+.seo-content {
+    align-items: start;
+}
+
+.seo-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.seo-block h4 {
+    flex: 0 0 auto;
+    min-height: 104px;
+}
+
+@media (max-width: 768px) {
+    .seo-block h4 {
+        min-height: 78px;
+    }
+}
