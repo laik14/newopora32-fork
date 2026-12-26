@@ -1,7 +1,7 @@
         // Basic variables
         let currentService = '';
         let scrollPosition = 0;
-        let currentCity = 'bryansk'; // Default city
+        let currentCity = (document.body && document.body.getAttribute('data-city')) || 'bryansk'; // Default city
 
         // City data for dynamic content
         const cityData = {
@@ -117,15 +117,24 @@
             // Update page title and meta
             document.getElementById('pageTitle').textContent = `ОПОРА — помощь при зависимости и созависимости в ${city.name}`;
             document.getElementById('pageDescription').setAttribute('content', `ОПОРА — консультации, апробация (оценка и маршрутизация), группы, вебинары и сопровождение. Связь: ${city.phone}`);
-            document.getElementById('pageKeywords').setAttribute('content', `ОПОРА ${city.geoPlace}, зависимость ${city.geoPlace}, созависимость ${city.geoPlace}, группы поддержки, консультации, вебинары, сопровождение`);
-            
+            const pageKeywords = document.getElementById('pageKeywords');
+            if (pageKeywords) pageKeywords.setAttribute('content', `ОПОРА ${city.geoPlace}, зависимость ${city.geoPlace}, созависимость ${city.geoPlace}, группы поддержки, консультации, вебинары, сопровождение`);
+
             // Update Open Graph tags
             document.getElementById('ogTitle').setAttribute('content', `ОПОРА — помощь при зависимости и созависимости в ${city.name}`);
             document.getElementById('ogDescription').setAttribute('content', `ОПОРА — поддержка при зависимости и созависимости в ${city.name}: консультации, апробация, группы, вебинары и сопровождение. Связь: ${city.phone}`);
-            
+            const seoBaseUrl = 'https://narcolog-vozrogdenie.ru';
+            const seoCityUrl = seoBaseUrl + (cityKey === 'bryansk' ? '/' : '/' + cityKey + '/');
+            const ogUrlEl = document.querySelector('meta[property="og:url"]');
+            const twitterUrlEl = document.querySelector('meta[name="twitter:url"]');
+            if (ogUrlEl) ogUrlEl.setAttribute('content', seoCityUrl);
+            if (twitterUrlEl) twitterUrlEl.setAttribute('content', seoCityUrl);
+
             // Update geo tags
             document.getElementById('geoRegion').setAttribute('content', city.geoRegion);
             document.getElementById('geoPlace').setAttribute('content', city.geoPlace);
+            document.querySelectorAll('meta[name="geo.position"]').forEach(el => el.setAttribute('content', `${city.coords.lat};${city.coords.lng}`));
+            document.querySelectorAll('meta[name="ICBM"]').forEach(el => el.setAttribute('content', `${city.coords.lat}, ${city.coords.lng}`));
             
             // Update main content
             document.getElementById('heroTitle').textContent = `ОПОРА — помощь при зависимости и созависимости в ${city.name}`;
@@ -319,9 +328,46 @@
                 }
             });
             
-            // Update canonical URL
-            document.getElementById('canonicalUrl').setAttribute('href', `https://narcolog-vozrogdenie.ru`);
-            
+            // Update canonical URL and hreflang
+            const canonicalEl = document.getElementById('canonicalUrl');
+            if (canonicalEl) canonicalEl.setAttribute('href', seoCityUrl);
+            document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(el => el.setAttribute('href', seoCityUrl));
+            const schemaEl = document.getElementById('schemaOrg');
+            if (schemaEl) {
+                try {
+                    const schema = JSON.parse(schemaEl.textContent);
+                    const graph = schema['@graph'] || [];
+                    const org = graph.find(x => x['@id'] === seoBaseUrl + '/#organization');
+                    if (org) {
+                        org.url = seoCityUrl;
+                        org.telephone = city.phone;
+                        if (org.address) {
+                            org.address.streetAddress = city.address;
+                            org.address.addressLocality = city.geoPlace;
+                            org.address.addressRegion = city.region;
+                        }
+                        if (org.geo) {
+                            org.geo.latitude = city.coords.lat;
+                            org.geo.longitude = city.coords.lng;
+                        }
+                        org.areaServed = [{ '@type': 'City', 'name': city.geoPlace }];
+                    }
+                    const webpage = graph.find(x => x['@type'] === 'WebPage');
+                    if (webpage) {
+                        webpage.url = seoCityUrl;
+                        webpage['@id'] = seoCityUrl + '#webpage';
+                        webpage.name = `ОПОРА — помощь при зависимости и созависимости в ${city.name}`;
+                    }
+                    const breadcrumbs = graph.find(x => x['@type'] === 'BreadcrumbList');
+                    if (breadcrumbs && breadcrumbs.itemListElement && breadcrumbs.itemListElement[0]) {
+                        breadcrumbs.itemListElement[0].item = seoCityUrl;
+                    }
+                    schemaEl.textContent = JSON.stringify(schema);
+                } catch (e) {
+                    console.warn('Schema update skipped', e);
+                }
+            }
+
             // Update service data prices for this city
             updateServiceDataPrices(city);
             
@@ -2425,14 +2471,15 @@ ${message}
 
         // Initialize everything
         document.addEventListener('DOMContentLoaded', function() {
-            // Initialize contact modal data for default city
-            updateContactModalData(cityData['bryansk']);
-            
+            const initialCityKey = cityData[currentCity] ? currentCity : 'bryansk';
+            // Initialize contact modal data for current city
+            updateContactModalData(cityData[initialCityKey]);
+
             // Initialize mobile call button
-            updateMobileCallButton(cityData['bryansk']);
-            
+            updateMobileCallButton(cityData[initialCityKey]);
+
             // Initialize SEO cities block
-            updateSeoCitiesBlock(cityData['bryansk']);
+            updateSeoCitiesBlock(cityData[initialCityKey]);
             // Setup smooth scrolling
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function (e) {

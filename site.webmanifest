@@ -1,0 +1,19 @@
+{
+  "name": "ОПОРА — помощь при зависимости и созависимости",
+  "short_name": "ОПОРА",
+  "description": "Консультации, апробация, группы поддержки, вебинары и сопровождение. Брянск и онлайн.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#f4d03f",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

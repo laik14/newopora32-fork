@@ -32,16 +32,78 @@
         return 'blog.html?post=' + encodeURIComponent(post.slug || post.id || '');
     }
 
+    function upsertMeta(attr, key, content) {
+        var selector = attr === 'property' ? 'meta[property="' + key + '"]' : 'meta[name="' + key + '"]';
+        var el = document.querySelector(selector);
+        if (!el) {
+            el = document.createElement('meta');
+            el.setAttribute(attr, key);
+            document.head.appendChild(el);
+        }
+        el.setAttribute('content', content || '');
+    }
+
+    function setCanonical(url) {
+        var link = document.querySelector('link[rel="canonical"]');
+        if (!link) {
+            link = document.createElement('link');
+            link.setAttribute('rel', 'canonical');
+            document.head.appendChild(link);
+        }
+        link.setAttribute('href', url);
+    }
+
+    function setArticleSchema(post, url) {
+        var script = document.getElementById('articleSchema');
+        if (!script) {
+            script = document.createElement('script');
+            script.type = 'application/ld+json';
+            script.id = 'articleSchema';
+            document.head.appendChild(script);
+        }
+        var schema = {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            'headline': post.title || 'Без названия',
+            'description': post.excerpt || '',
+            'datePublished': post.date || '',
+            'dateModified': post.date || '',
+            'author': { '@type': 'Organization', 'name': post.author || 'ОПОРА' },
+            'publisher': { '@type': 'Organization', 'name': 'ОПОРА', 'url': 'https://narcolog-vozrogdenie.ru/' },
+            'mainEntityOfPage': { '@type': 'WebPage', '@id': url },
+            'url': url,
+            'inLanguage': 'ru-RU'
+        };
+        script.textContent = JSON.stringify(schema);
+    }
+
     var params = new URLSearchParams(window.location.search);
     var slug = params.get('post');
+    var blogBaseUrl = 'https://narcolog-vozrogdenie.ru/blog.html';
+
+    if (!slug) {
+        setCanonical(blogBaseUrl);
+    }
 
     if (slug) {
         var post = posts.find(function (p) { return (p.slug || p.id) === slug; });
         if (!post) {
+            upsertMeta('name', 'robots', 'noindex, follow');
             root.innerHTML = '<div class="blog-empty"><h1>Статья не найдена</h1><p>Возможно, запись снята с публикации или ссылка устарела.</p><p><a class="blog-back" href="blog.html">← Все статьи блога</a></p></div>';
             return;
         }
-        document.title = (post.title || 'Блог') + ' — ОПОРА';
+        var articleUrl = blogBaseUrl + '?post=' + encodeURIComponent(post.slug || post.id || '');
+        var articleTitle = (post.title || 'Блог') + ' — ОПОРА';
+        document.title = articleTitle;
+        setCanonical(articleUrl);
+        upsertMeta('name', 'description', post.excerpt || '');
+        upsertMeta('property', 'og:type', 'article');
+        upsertMeta('property', 'og:title', articleTitle);
+        upsertMeta('property', 'og:description', post.excerpt || '');
+        upsertMeta('property', 'og:url', articleUrl);
+        upsertMeta('name', 'twitter:title', articleTitle);
+        upsertMeta('name', 'twitter:description', post.excerpt || '');
+        setArticleSchema(post, articleUrl);
         var article = document.createElement('article');
         article.className = 'blog-article';
         var meta = formatDate(post.date) + (post.author ? ' · ' + post.author : '');
